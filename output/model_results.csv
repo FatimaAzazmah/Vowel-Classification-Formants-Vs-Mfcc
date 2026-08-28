@@ -1,0 +1,10 @@
+Model,Accuracy
+Random Forest (Formants),0.9696969696969697
+SVM (Formants),0.9595959595959596
+Logistic Regression (Formants),0.6565656565656566
+Random Forest (MFCC),0.5151515151515151
+SVM (MFCC),0.45454545454545453
+Logistic Regression (MFCC),0.3838383838383838
+Random Forest (Combined),0.8939393939393939
+SVM (Combined),0.8939393939393939
+Logistic Regression (Combined),0.696969696969697
